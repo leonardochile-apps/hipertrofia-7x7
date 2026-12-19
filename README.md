@@ -1,4 +1,6 @@
-# Hipertrofia 7x7
+# Leo Plan
+
+Creada y desarrollada por **Leonardo Rebolledo** (2026).
 
 Guía y app web de musculación e hipertrofia pensada para un turno de trabajo 7x7 (7 días de turno y 7 de descanso).
 
@@ -35,9 +37,11 @@ Las librerías three.js r128 y su GLTFLoader se cargan desde cdnjs y jsDelivr, a
 | `hmr.json` | Modelo anatómico human-muscle-rig (glTF con datos embebidos) |
 | `hmrmap.js` | Relación entre músculos de la guía y colores del modelo |
 
-## Créditos
+## Autor y créditos
 
-Ver [NOTICE.md](NOTICE.md). El modelo 3D es de terceros con licencia CC BY 4.0 y exige mantener su crédito.
+Leo Plan: © 2026 Leonardo Rebolledo, creador y desarrollador.
+
+Componentes de terceros: ver [NOTICE.md](NOTICE.md). El modelo 3D es de terceros con licencia CC BY 4.0 y exige mantener su crédito.
 
 ## Aviso
 

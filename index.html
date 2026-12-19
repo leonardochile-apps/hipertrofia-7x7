@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hipertrofia 7x7</title>
-<meta name="claude:search" content="Guía y app de musculación e hipertrofia para un turno de trabajo 7x7. En el teléfono funciona como app con pestañas: Hoy muestra la sesión del día con registro rápido de series y temporizador de descanso; además rutina de turno y descanso, modelo 3D anatómico que anima cada ejercicio con los músculos coloreados por función, técnica paso a paso, progresión y registro local. Parecido a un planificador de gimnasio o diario de entrenamiento.">
+<title>Leo Plan</title>
+<meta name="author" content="Leonardo Rebolledo">
+<meta name="claude:search" content="Leo Plan: guía y app de musculación e hipertrofia para un turno de trabajo 7x7. En el teléfono funciona como app con pestañas: Hoy muestra la sesión del día con registro rápido de series y temporizador de descanso; además rutina de turno y descanso, modelo 3D anatómico que anima cada ejercicio con los músculos coloreados por función, técnica paso a paso, progresión y registro local. Parecido a un planificador de gimnasio o diario de entrenamiento.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -48,6 +49,8 @@ button{cursor:pointer}
 .seg button[aria-pressed=true]{background:#fff;color:#16181c;font-weight:600}
 @media(max-width:520px){.hint{display:none}}
 .cred{font-size:11px;color:#8d96a0;margin:6px 4px 0;text-align:right}.cred a{color:#b9c2cc}
+.brand{font:800 15px/1 Archivo,Inter,sans-serif;color:var(--acc2);margin:0 0 6px}
+.by{font-size:14px;color:#a6afb9;margin:-4px 0 12px}
 .hint{font-size:13px;color:#a6afb9;background:rgba(0,0,0,.35);padding:6px 10px;border-radius:999px}
 .fall{position:absolute;inset:0;display:none;place-items:center;padding:24px;text-align:center;color:#c9cfd6}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -252,7 +255,8 @@ body.app .tabbar{display:flex}
 
 <header class="band hero" id="modelo" data-tab="modelo">
   <div class="in">
-    <h1>Hipertrofia 7x7</h1>
+    <h1>Leo Plan</h1>
+    <p class="by">Hipertrofia para turno 7x7 · Creada y desarrollada por Leonardo Rebolledo</p>
     <p class="mut">Un programa de 8 semanas pensado para tu turno: menos tiempo y mismo estímulo en faena, más volumen en tus días libres. Gira el cuerpo, toca un músculo para ver su anatomía o elige un ejercicio para verlo en movimiento con cada músculo marcado según su función.</p>
     <div class="hgrid">
       <div>
@@ -291,6 +295,7 @@ body.app .tabbar{display:flex}
 <main>
 <section class="band" id="hoy" data-tab="hoy">
   <div class="in">
+    <p class="brand">Leo Plan</p>
     <h2>Hoy</h2>
     <div class="dnav"><button type="button" class="icb" id="d-prev" aria-label="Día anterior">‹</button><div class="dt" aria-live="polite"><b id="d-title"></b><span id="d-sub"></span></div><button type="button" class="icb" id="d-next" aria-label="Día siguiente">›</button></div>
     <div class="hset">
@@ -488,6 +493,8 @@ body.app .tabbar{display:flex}
       <li>ACE. Exercise Library: Triceps Pressdown. <a href="https://acefitness.org/education-and-resources/lifestyle/exercise-library/3/triceps-pressdown">ACE</a></li>
       <li>ACE. Exercise Library: Seated Leg Press. <a href="https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/">ACE</a></li>
     </ol>
+    <h3>Sobre Leo Plan</h3>
+    <p>Leo Plan fue creada y desarrollada por Leonardo Rebolledo en 2026, como guía y app de entrenamiento para su turno 7x7.</p>
     <h3>Modelo 3D</h3>
     <p class="credit">human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (<a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/</a>).</p>
     <p>Cambios hechos para esta guía: versión liviana descomprimida, colores por función muscular y movimiento de cada ejercicio aplicado al esqueleto del modelo. Si el modelo no carga, la guía muestra un modelo simplificado propio.</p>
@@ -504,7 +511,7 @@ body.app .tabbar{display:flex}
 </nav>
 
 <footer class="band" style="padding-top:0">
-  <div class="in"><p>Guía de referencia preparada con estudios revisados en diciembre de 2026. No reemplaza la indicación de tu médico, profesor o entrenador. Si aparece dolor agudo, detén el ejercicio.</p></div>
+  <div class="in"><p><b>Leo Plan</b> · Creada y desarrollada por Leonardo Rebolledo, 2026.</p><p>Guía de referencia preparada con estudios revisados en diciembre de 2026. No reemplaza la indicación de tu médico, profesor o entrenador. Si aparece dolor agudo, detén el ejercicio.</p></div>
 </footer>
 
 <script src="data.js"></script>
